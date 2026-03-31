@@ -1,0 +1,33 @@
+{
+  "signals": [
+    {
+      "capability": "multi-camera-correlation",
+      "evidence": [
+        "platform/vision-runtime/multi_camera_runtime.py",
+        "platform/vision-runtime/correlation_surface.py"
+      ]
+    },
+    {
+      "capability": "edge-fleet-operations",
+      "evidence": [
+        "platform/control-plane/runtime_topology.py",
+        "platform/control-plane/edge_fleet_surface.py"
+      ]
+    },
+    {
+      "capability": "assistant-investigation",
+      "evidence": [
+        "platform/assistant/agent_surface.py",
+        "platform/assistant/investigation_flow.py"
+      ]
+    },
+    {
+      "capability": "rbac-review-governance",
+      "evidence": [
+        "ops/access-control/policy_surface.py",
+        "ops/access-control/review_paths.py",
+        "ops/access-control/audit_surface.py"
+      ]
+    }
+  ]
+}

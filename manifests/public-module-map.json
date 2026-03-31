@@ -1,0 +1,36 @@
+{
+  "repository": "computer-vision-platform-public-showcase",
+  "intent": "public-safe showcase shell",
+  "modules": [
+    {
+      "id": "api-surface",
+      "path": "apps/api-surface",
+      "purpose": "Abstract API families, DTO-like contracts, and public-safe query families."
+    },
+    {
+      "id": "operator-surface",
+      "path": "apps/operator-surface",
+      "purpose": "Operator workflow families and screen-group manifests."
+    },
+    {
+      "id": "vision-runtime",
+      "path": "platform/vision-runtime",
+      "purpose": "Pseudocode interfaces for source ingestion, detection, monitoring, grouped camera runtime families, and multi-camera correlation."
+    },
+    {
+      "id": "control-plane",
+      "path": "platform/control-plane",
+      "purpose": "Pseudocode surfaces for orchestration, grouping, runtime supervision, rollout control, and edge fleet operations."
+    },
+    {
+      "id": "assistant-surface",
+      "path": "platform/assistant",
+      "purpose": "Agent-facing request, response, context-family, and investigation-flow surfaces for operational assistance."
+    },
+    {
+      "id": "access-control",
+      "path": "ops/access-control",
+      "purpose": "RBAC-ready roles, actions, policy boundaries, audit workflow surfaces, and governed review paths."
+    }
+  ]
+}

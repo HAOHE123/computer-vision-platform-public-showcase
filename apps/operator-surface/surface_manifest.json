@@ -1,0 +1,33 @@
+{
+  "surfaceFamilies": [
+    {
+      "id": "overview",
+      "audience": ["operator", "reviewer", "engineer"]
+    },
+    {
+      "id": "monitoring",
+      "audience": ["operator", "engineer"]
+    },
+    {
+      "id": "incident-review",
+      "audience": ["reviewer", "engineer", "admin"]
+    },
+    {
+      "id": "model-registry",
+      "audience": ["engineer", "admin"]
+    },
+    {
+      "id": "source-registry",
+      "audience": ["engineer", "admin"]
+    },
+    {
+      "id": "deployment-control",
+      "audience": ["engineer", "admin"]
+    },
+    {
+      "id": "assistant",
+      "audience": ["operator", "reviewer", "engineer", "admin"]
+    }
+  ],
+  "policy": "Implementation intentionally omitted."
+}

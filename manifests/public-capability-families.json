@@ -1,0 +1,24 @@
+{
+  "capabilityFamilies": [
+    {
+      "id": "capture-monitoring",
+      "summary": "Source registration, monitoring concepts, and multi-camera supervision families."
+    },
+    {
+      "id": "detection-eventing",
+      "summary": "Frame analysis, event extraction, severity shaping, and incident-facing signal families."
+    },
+    {
+      "id": "assistant-investigation",
+      "summary": "LLM and agent-ready guidance, triage, and operational explanation families."
+    },
+    {
+      "id": "ops-governance",
+      "summary": "RBAC-ready access, review workflows, and audit-oriented capability mapping."
+    },
+    {
+      "id": "deployment-topology",
+      "summary": "Edge-oriented runtime grouping, control-plane supervision, and rollout surface families."
+    }
+  ]
+}

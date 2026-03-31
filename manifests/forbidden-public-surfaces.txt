@@ -1,0 +1,9 @@
+apps/web/src
+apps/fastapi/services
+apps/fastapi/db/migrations
+docs/redesign
+docs/roadmap
+docs/agent
+docs/private
+legacy
+
